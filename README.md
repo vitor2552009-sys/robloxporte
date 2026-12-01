@@ -1,80 +1,87 @@
-# HAZE TEAM — Roblox Studio Mobile
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/HAZE%20TEAM-DEVELOPMENT-8A2BE2?style=for-the-badge](https://img.shields.io/badge/HAZE%20TEAM-DEVELOPMENT-8A2BE2?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white)" /> \</p>
+# HAZE TEAM
 
-\<h3 align="center">ROBLOX STUDIO MOBILE\</h3>
+### Roblox Studio Mobile
 
-\<p align="center">   A new way to manage and publish your Roblox projects.   \<br>   Developed by \<b>Neob\</b> | HAZE TEAM \</p>
+![Java](https://img.shields.io/badge/Java-Development-orange?style=flat-square&logo=openjdk)
+![C++](https://img.shields.io/badge/C++-Development-blue?style=flat-square&logo=cplusplus)
+![Status](https://img.shields.io/badge/Status-In_Development-8A2BE2?style=flat-square)
 
 ---
 
-## About the Project
+## Overview
 
-The **Roblox Studio Mobile** is a project developed by HAZE TEAM, focused on providing management and publishing features for Roblox experiences through a mobile-oriented interface.
+Roblox Studio Mobile is a project developed by HAZE TEAM, designed to provide tools for managing and publishing Roblox experiences through a mobile-oriented interface.
 
-The project aims to simplify access to Places, account management and project publishing.
+Developed by **Neob**.
+
+---
 
 ## Features
 
-- Account connection system.
-- Roblox Places management.
-- Experience publishing.
-- Mobile-oriented interface.
-- Project management.
-- Publishing and updating resources.
+| Feature | Description |
+|:---|:---|
+| Account System | Roblox account connection |
+| Place Management | Access and manage Roblox Places |
+| Publishing | Publish and update experiences |
+| Mobile Interface | Mobile-oriented experience |
+| Project Management | Manage development projects |
+
+---
 
 ## Preview
 
-### Publish As — Publishing Management
+**Publish As — Roblox Integration**
 
-\<p align="center">   \<img src="assets/publish-as.png" width="90%" alt="Publish As interface"/> \</p>
+![Publish As](assets/publish-as.png)
 
-*Publishing management and Roblox account connection interface.*
+---
 
 ## Technologies
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=java,cpp](https://skillicons.dev/icons?i=java,cpp)" /> \</p>
+| Technology | Purpose |
+|:---|:---|
+| Java | Main project development |
+| C++ | Additional components and functionality |
 
-| Technology | Application                    |
-| ---------- | ------------------------------ |
-| Java       | Project development            |
-| C++        | Components and functionalities |
-
-## Developer
-
-**Neob**
-
-Responsible for the development and implementation of Roblox Studio Mobile.
+---
 
 ## Development Team
 
 **HAZE TEAM**
 
-A development team focused on creating projects, tools and solutions for the Roblox ecosystem.
-
-## Security
-
-- Never share session cookies.
-- Never publish credentials or tokens on GitHub.
-- Do not share temporary authentication codes.
-- Always use secure authentication methods.
-
-## Project Status
-
-**In Development**
-
-## Credits
-
-**HAZE TEAM © 2026**
-
-Developed by **Neob**.
-
-All rights reserved to their respective owners.
+Developer: **Neob**
 
 ---
 
-\<p align="center">
-&#x20; \<b>HAZE TEAM\</b>
-&#x20; \<br>
-&#x20; \<sub>BUILD. CREATE. PUBLISH.\</sub>
-\</p>
+## Security
+
+- Never share authentication cookies.
+- Never expose account credentials.
+- Never publish private tokens.
+- Protect your Roblox account.
+
+---
+
+## Project Information
+
+**Project:** Roblox Studio Mobile
+
+**Organization:** HAZE TEAM
+
+**Developer:** Neob
+
+**Status:** In Development
+
+**Year:** 2026
+
+---
+
+<div align="center">
+
+**HAZE TEAM**
+
+`BUILD. CREATE. PUBLISH.`
+
+</div>
+
